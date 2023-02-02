@@ -8,6 +8,9 @@ git clone git@github.com:takkii/config.git
 
 # 本体
 git clone git@github.com:takkii/phantom.git
+
+# example to init.vim
+set runtimepath+=~/phantom
 ```
 
 _以上_
