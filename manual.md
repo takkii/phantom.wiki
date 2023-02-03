@@ -12,7 +12,7 @@ cd phantom
 # インストール (configレポジトリ + 依存ライブラリ)
 ruby install.rb
 
-# アンインストール (configレポジトリ)
+# アンインストール (configレポジトリ + 依存ライブラリ)
 ruby uninstall.rb
 
 # Example init.vim etc.
