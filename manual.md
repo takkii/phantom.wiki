@@ -3,13 +3,19 @@
 ```markdown
 cd $HOME
 
-# 辞書ファイル
-git clone git@github.com:takkii/config.git
-
 # 本体
 git clone git@github.com:takkii/phantom.git
 
-# example to init.vim
+# 本体に移動
+cd phantom
+
+# インストール (configレポジトリ + 依存ライブラリ)
+ruby install.rb
+
+# アンインストール (configレポジトリ)
+ruby uninstall.rb
+
+# Example init.vim etc.
 set runtimepath+=~/phantom
 ```
 
