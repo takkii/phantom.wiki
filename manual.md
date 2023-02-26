@@ -17,6 +17,9 @@ ruby uninstall.rb
 
 # Example init.vim etc.
 set runtimepath+=~/phantom
+
+# Use Vim-Plug
+Plug 'takkii/phantom'
 ```
 
 _以上_
