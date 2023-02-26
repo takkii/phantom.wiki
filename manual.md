@@ -15,10 +15,10 @@ ruby install.rb
 # アンインストール (configレポジトリ + 依存ライブラリ)
 ruby uninstall.rb
 
-# Example init.vim etc.
+# Write to init.vim etc.
 set runtimepath+=~/phantom
 
-# Use Vim-Plug
+# Use Vim-Plug.
 Plug 'takkii/phantom'
 ```
 
