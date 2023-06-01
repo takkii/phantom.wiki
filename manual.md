@@ -28,7 +28,7 @@ ruby install.rb
 # アンインストール (configレポジトリ + 依存ライブラリ)
 ruby uninstall.rb
 
-# ログ作成先、フォルダの作成
+# ログファイル記録場所、フォルダの作成
 ruby log_folder.rb
 
 # 開発時、init.vimに書く
