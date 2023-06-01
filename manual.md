@@ -21,7 +21,7 @@ ruby uninstall.rb
 # Write to init.vim etc.
 set runtimepath+=~/phantom
 
-# Use Vim-Plug (Now, not use. because Private repo).
+# Use Vim-Plug.
 Plug 'takkii/phantom'
 ```
 
