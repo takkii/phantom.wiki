@@ -4,6 +4,8 @@
 
 ※ どちらも辞書を読み込み、単語数を増やす。
 
+_[PHP-complete]と表示_
+
 #### 環境構築
 
 ※ 適宜、コマンドは変更する。
@@ -26,10 +28,13 @@ ruby install.rb
 # アンインストール (configレポジトリ + 依存ライブラリ)
 ruby uninstall.rb
 
-# Write to init.vim etc.
+# ログ作成先、フォルダの作成
+ruby log_folder.rb
+
+# 開発時、init.vimに書く
 set runtimepath+=~/phantom
 
-# Use Vim-Plug.
+# Vim-Plugを利用するときに追加
 Plug 'takkii/phantom'
 ```
 
