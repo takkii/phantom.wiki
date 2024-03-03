@@ -12,7 +12,7 @@
 ・ phantom is independent project.
 ```
 
-※ See [real](https://github.com/takkii/real/wiki/manual) project.
+_※ See [real](https://github.com/takkii/real/wiki/manual) project._
 
 #### Please read the documentation
 
@@ -22,4 +22,4 @@
 
 - :h phantom@ja
 
-※ 英語/日本語でphantomの設定方法などを書きました。
+_※ I wrote how to set up phantom in English/Japanese._
