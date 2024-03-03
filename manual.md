@@ -1,53 +1,15 @@
-### Phantom
-
-> realの開発版、現在はPHPに対しての入力補完リスト。
-
-※ どちらも辞書を読み込み、単語数を増やす(PHP7とPHP8から単語を抽出)。
-
-> Pythonバージョンが3.4以下で例外が発生します。3.5から通常の補完リストが流れます。
-
-※ Python4に対応するとき、ユーザテストを行ってから条件分岐を更新します。
-
-_動作時、[PHP-complete]と表示。_
-
-> :h phantom@ja
-
-日本語ヘルプを表示します。
-
-> :h phantom@en
-
-英語ヘルプを表示します。
-
-#### 環境構築
-
-※ 適宜、コマンドは変更する。
+Specification
 
 ```markdown
-cd $HOME
+・ raise, python 3.4 and below, 4.x or higher.
 
-# 本体
-git clone git@github.com:takkii/phantom.git
+・ ported, pake and pake.py from the go_straight project.
 
-# 辞書
-git clone git@github.com:takkii/config.git
+・ UNIX environment is recommended, support pynvim 0.5.0.
 
-# 本体に移動
-cd phantom
+・ phantom project no longer depends on config project.
 
-# インストール (configレポジトリ + 依存ライブラリ)
-ruby install.rb
-
-# アンインストール (configレポジトリ + 依存ライブラリ)
-ruby uninstall.rb
-
-# ログファイル記録場所、フォルダの作成
-ruby log_folder.rb
-
-# 開発時、init.vimに書く
-set runtimepath+=~/phantom
-
-# Vim-Plugを利用するときに追加
-Plug 'takkii/phantom'
+・ phantom is independent project.
 ```
 
-_以上_
+※ See [real](https://github.com/takkii/real/wiki/manual) project.
