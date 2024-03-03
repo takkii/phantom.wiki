@@ -1,4 +1,4 @@
-Specification
+### Specification
 
 ```markdown
 ・ raise, python 3.4 and below, 4.x or higher.
@@ -13,3 +13,11 @@ Specification
 ```
 
 ※ See [real](https://github.com/takkii/real/wiki/manual) project.
+
+#### Please read the documentation
+
+- :h phantom@en
+
+- :h phantom@ja
+
+※ 英語/日本語でphantomの設定方法などを書きました。
