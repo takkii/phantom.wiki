@@ -16,6 +16,8 @@
 
 #### Please read the documentation
 
+> Start Neovim/Vim
+
 - :h phantom@en
 
 - :h phantom@ja
