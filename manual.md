@@ -23,3 +23,5 @@ _※ See [real](https://github.com/takkii/real/wiki/manual) project._
 - :h phantom@ja
 
 _※ I wrote how to set up phantom in English/Japanese._
+
+![phantom move in deoplete](https://github.com/takkii/photo/blob/main/images/phantom_php_method.gif)
